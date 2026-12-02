@@ -8,3 +8,4 @@ This repository hosts technical articles, notes, and research findings.
 - [🕵️‍♂️ Using Frida for Dynamic Analysis of Malware Network Communications](Using-Frida-for-Dynamic-Analysis.md)
 - [🕵️‍♂️ Windows Debug API as a Red Team Vector: AeDebug, IFEO, and SilentProcessExit, UAC Bypass, and Credential Dumping](WindowsDebugAPI-as-a-RedTeam-Vector.md)
 - [🦆 Using DuckDB for CTI and DFIR Investigations: Fast Local Analysis of IOCs, DNS, Connections, and Process Telemetry](Using-DuckDB-for-CTI-and-DFIR-Investigations.md)
+- [🧪 Make the Code Disagree with Itself: Finding Correctness Bugs in a Regexp Engine I Did Not Write](Differential-Testing-a-Regexp-Engine.md)
