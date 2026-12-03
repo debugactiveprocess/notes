@@ -2,8 +2,6 @@
 
 This note is a static analysis of a Linux bot that calls itself **kestrel**. The sample is a small, statically linked, stripped ELF for x86-64. A first pass over its strings shows persistence paths, an XMRig dropper, an SSH worm and a list of more than 1,500 proxies, but no command-and-control (C2) address. The address is there: it is encrypted with ChaCha20, and a second control channel is disguised as STUN traffic.
 
-Everything below comes from Ghidra 12.2 (headless, scripted with PyGhidra) and a few lines of Python. The sample was never executed. Where I could not confirm something statically, I say so.
-
 Network indicators are defanged (`[.]`).
 
 ## The sample
@@ -339,5 +337,3 @@ rule Linux_Kestrel_ProxyBot
 - **Fix the call graph before reading.** The missing `main` hid the structure of the whole program.
 - **Decrypt offline.** Once the cipher and its parameters are identified, the configuration can be recovered from the file without running attacker code.
 - **Share the functions, not only the hashes.** I exported the 384 functions to MISP as `ghidra-function` objects with [misp-ghidra](https://github.com/MISP/misp-ghidra), together with the indicators above. Domains and file hashes change with every build; the ChaCha20 routine, the STUN client and the command dispatcher will not, and a future sample that reuses them will match on function hashes even when no classic indicator does.
-
-Limits of this analysis: it is static only, the C2 was not contacted, the payloads it serves (`l.sh`, `xmrig_x86_64`) were not retrieved, and the items marked as not traced above remain open.
