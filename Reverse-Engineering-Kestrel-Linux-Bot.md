@@ -198,6 +198,8 @@ The 1,643 proxy URLs seen in the strings are not a list offered to customers. Th
 
 These are third-party open proxies. They are useful to explain traffic seen on a victim, but they are poor blocking indicators.
 
+The full list, in the order of the pointer table, is in [samples/kestrel-embedded-proxies.txt](samples/kestrel-embedded-proxies.txt).
+
 ## Miner and credential theft
 
 `MINE` builds this command line, with the pool and wallet supplied by the C2 (none is stored in the binary):
