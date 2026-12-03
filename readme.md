@@ -9,3 +9,4 @@ This repository hosts technical articles, notes, and research findings.
 - [🕵️‍♂️ Windows Debug API as a Red Team Vector: AeDebug, IFEO, and SilentProcessExit, UAC Bypass, and Credential Dumping](WindowsDebugAPI-as-a-RedTeam-Vector.md)
 - [🦆 Using DuckDB for CTI and DFIR Investigations: Fast Local Analysis of IOCs, DNS, Connections, and Process Telemetry](Using-DuckDB-for-CTI-and-DFIR-Investigations.md)
 - [🧪 Make the Code Disagree with Itself: Finding Correctness Bugs in a Regexp Engine I Did Not Write](Differential-Testing-a-Regexp-Engine.md)
+- [🦅 Reverse Engineering Kestrel: A Linux Proxy and DDoS Bot That Hides Its C2 Behind ChaCha20 and STUN](Reverse-Engineering-Kestrel-Linux-Bot.md)
