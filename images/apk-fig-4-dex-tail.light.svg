@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" role="img" aria-label="classes2.dex of sample A, drawn to scale. The DEX header declares 43,084 bytes, about 4 percent of the file. The remaining 986,880 bytes are an appended payload with an entropy of 8.0 bits per byte. The Adler-32 checksum in the header is valid for the declared range, but a tool that checksums the whole file gets a mismatch. No field of the DEX format refers to the appended range.">
+  <defs><marker id="a-fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2328"/></marker><marker id="a-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#656d76"/></marker><marker id="a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b42318"/></marker><marker id="a-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1a7f37"/></marker></defs>
+  <text x="40" y="20" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">classes2.dex (1,029,964 bytes, to scale)</text>
+  <rect x="40" y="60" width="30" height="46" rx="3" fill="none" stroke="#1a7f37" stroke-width="1.8"/>
+  <rect x="40" y="60" width="30" height="46" fill="#1a7f37" fill-opacity="0.25"/>
+  <rect x="70" y="60" width="690" height="46" rx="3" fill="none" stroke="#b42318" stroke-width="1.4"/>
+  <rect x="70" y="60" width="690" height="46" fill="#b42318" fill-opacity="0.1"/>
+  <text x="415.0" y="80" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2328">appended payload: 986,880 bytes</text>
+  <text x="415.0" y="97" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">entropy 8.0 bits per byte (encrypted or compressed)</text>
+  <line x1="55.0" y1="46" x2="55.0" y2="58" fill="none" stroke="#1a7f37" stroke-width="1.4"/>
+  <text x="40" y="44" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1a7f37">DEX: 43,084 bytes (header file_size)</text>
+  <path d="M40 116 L40 126 L70 126 L70 116" fill="none" stroke="#1a7f37" stroke-width="1.4"/>
+  <line x1="55.0" y1="126" x2="55.0" y2="150" fill="none" stroke="#1a7f37" stroke-width="1.4"/>
+  <text x="63.0" y="154" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1a7f37">Adler-32 in the header matches this range</text>
+  <path d="M40 172 L40 186 L760 186 L760 116" fill="none" stroke="#b42318" stroke-width="1.4"/>
+  <text x="400.0" y="206" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#b42318">androguard computes Adler-32 over the whole file: mismatch, "Wrong Adler32 checksum"</text>
+  <text x="400.0" y="224" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">no field of the DEX format refers to the appended range</text>
+</svg>
