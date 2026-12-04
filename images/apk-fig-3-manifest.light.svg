@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" role="img" aria-label="The binary manifest of sample A. The file header has type 0x0000 instead of 0x0003. The string pool declares 508 strings but has 160. The attribute that carries the permission name has no namespace and its name is an empty string, so the name is only recoverable through the resource map, where index 31 holds the resource ID of android:name. A second attribute named tag is appended to every element and points to a string outside the pool.">
+  <defs><marker id="a-fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2328"/></marker><marker id="a-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#656d76"/></marker><marker id="a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b42318"/></marker><marker id="a-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1a7f37"/></marker></defs>
+  <text x="24" y="28" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">AndroidManifest.xml (22,360 bytes)</text>
+  <rect x="24" y="44" width="300" height="46" rx="3" fill="none" stroke="#1f2328" stroke-width="1.4"/>
+  <text x="36" y="63" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2328">File header</text>
+  <text x="140" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b42318">type = 0x0000</text>
+  <text x="140" y="80" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">expected 0x0003</text>
+  <rect x="24" y="98" width="300" height="46" rx="3" fill="none" stroke="#1f2328" stroke-width="1.4"/>
+  <text x="36" y="117" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2328">String pool</text>
+  <text x="140" y="117" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b42318">stringCount = 508</text>
+  <text x="140" y="134" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">160 offsets fit before the data</text>
+  <rect x="24" y="152" width="300" height="46" rx="3" fill="none" stroke="#1f2328" stroke-width="1.4"/>
+  <text x="36" y="171" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2328">Resource map</text>
+  <text x="140" y="171" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">32 resource IDs</text>
+  <text x="140" y="188" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">one per attribute name</text>
+  <rect x="24" y="206" width="300" height="46" rx="3" fill="none" stroke="#1f2328" stroke-width="1.4"/>
+  <text x="36" y="225" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2328">Element</text>
+  <text x="140" y="225" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b42318">&lt;uses-permission&gt;</text>
+  <text x="140" y="242" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">attributes of 24 bytes, not 20</text>
+  <rect x="24" y="260" width="300" height="34" rx="3" fill="none" stroke="#656d76" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="36" y="279" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#656d76">...</text>
+  <text x="140" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">124 more elements</text>
+  <text x="400" y="28" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">How the permission attribute is resolved</text>
+  <rect x="400" y="44" width="376" height="62" rx="3" fill="none" stroke="#1f2328" stroke-width="1.4"/>
+  <text x="412" y="63" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">attribute 1</text>
+  <text x="412" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">namespace = -1   name = 31</text>
+  <text x="412" y="97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">value = "android.permission.ACCESS_NETWORK_STATE"</text>
+  <rect x="400" y="150" width="170" height="52" rx="3" fill="none" stroke="#b42318" stroke-width="1.4"/>
+  <rect x="400" y="150" width="170" height="52" fill="#b42318" fill-opacity="0.18"/>
+  <text x="485" y="171" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">string pool [31]</text>
+  <text x="485" y="190" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b42318">""  (empty)</text>
+  <rect x="606" y="150" width="170" height="52" rx="3" fill="none" stroke="#1a7f37" stroke-width="1.4"/>
+  <rect x="606" y="150" width="170" height="52" fill="#1a7f37" fill-opacity="0.12"/>
+  <text x="691" y="171" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">resource map [31]</text>
+  <text x="691" y="190" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1a7f37">0x01010003</text>
+  <line x1="485" y1="106" x2="485" y2="146" fill="none" stroke="#b42318" stroke-width="1.4" marker-end="url(#a-ac)"/>
+  <line x1="691" y1="106" x2="691" y2="146" fill="none" stroke="#1a7f37" stroke-width="1.4" marker-end="url(#a-ok)"/>
+  <text x="485" y="222" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#b42318">what a name-based tool sees</text>
+  <line x1="691" y1="202" x2="691" y2="236" fill="none" stroke="#1a7f37" stroke-width="1.4" marker-end="url(#a-ok)"/>
+  <text x="691" y="254" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1a7f37">android:name</text>
+  <text x="691" y="271" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">what Android uses</text>
+  <rect x="400" y="300" width="376" height="62" rx="3" fill="none" stroke="#1f2328" stroke-width="1.4"/>
+  <text x="412" y="319" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">attribute 2, appended to every element</text>
+  <text x="412" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">namespace = android   name = "tag"</text>
+  <text x="412" y="353" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">value = string 7158</text>
+  <text x="560" y="353" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#b42318">outside the pool</text>
+  <path d="M324 229.0 L362 229.0 L362 75 L396 75" fill="none" stroke="#656d76" stroke-width="1.4" marker-end="url(#a-mu)"/>
+  <path d="M324 241.0 L374 241.0 L374 331 L396 331" fill="none" stroke="#656d76" stroke-width="1.4" marker-end="url(#a-mu)"/>
+  <text x="24" y="404" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#656d76">Red: fields a strict parser rejects or misreads. Green: the path Android follows.</text>
+</svg>
