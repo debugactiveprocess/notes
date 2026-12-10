@@ -11,3 +11,4 @@ This repository hosts technical articles, notes, and research findings.
 - [🧪 Make the Code Disagree with Itself: Finding Correctness Bugs in a Regexp Engine I Did Not Write](Differential-Testing-a-Regexp-Engine.md)
 - [🦅 Reverse Engineering Kestrel: A Linux Proxy and DDoS Bot That Hides Its C2 Behind ChaCha20 and STUN](Reverse-Engineering-Kestrel-Linux-Bot.md)
 - [📦 Tolerant Parser, Strict Tool: How Two Android Bankers Stop Static Analysis Before It Starts](Android-APK-Anti-Analysis-Parser-Gaps.md)
+- [📊 Your Packer Rule Is Measuring the Wrong Bytes: What 15475 Clean Binaries and 146 Packed Samples Say About Section Entropy](Packer-Detection-With-Section-Entropy.md)
