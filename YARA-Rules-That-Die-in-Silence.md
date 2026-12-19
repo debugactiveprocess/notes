@@ -47,6 +47,13 @@ not compile, 2,329 import a module that only exists in a custom build
 other tool, and 1,319 use the old `entrypoint` keyword, which YARA deprecated
 in favour of `pe.entry_point` and YARA-X does not support. Syntax errors: 26.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/yara-fig-3-failures.dark.svg">
+  <img alt="Why 5,456 distinct rules do not compile with YARA-X: 2,329 import a module YARA-X does not have, 1,691 use an identifier defined by another tool, 1,319 use the deprecated entrypoint keyword and 117 fail for other reasons, syntax errors included." src="images/yara-fig-3-failures.light.svg">
+</picture>
+
+*Rules written for a custom build or a specific scanner fail everywhere else. Rules written in plain YARA almost never do.*
+
 So the rules compile. The question is whether they can match.
 
 ## 1. A constant must fit the type it is compared with
@@ -236,6 +243,91 @@ compiles". Three cheap checks would have caught all of them:
 ```
 yr check --recursive rules/
 ```
+
+## What a rule built to last looks like
+
+The eight habits are about avoiding mistakes. The same corpus also says
+something about the shape of rules that survive review. YARA Forge only
+accepts rules that pass a quality check, so I compared the structure of its
+11,873 rules with the 68,670 distinct rules found only in the other
+repositories.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/yara-fig-2-anatomy.dark.svg">
+  <img alt="Share of rules with each trait in the curated YARA Forge package and in the other public repositories. Checks the file format: 62.0% and 29.3%. Bounds the file size: 47.2% and 29.5%. Checks format and size: 26.8% and 12.8%. Checks neither and uses no module: 17.3% and 32.4%. Condition is a single pattern or any of: 3.8% and 19.4%." src="images/yara-fig-2-anatomy.light.svg">
+</picture>
+
+*Curated rules say what kind of file they are for, and ask for more than one piece of evidence.*
+
+Three differences stand out.
+
+**They say what they are looking at.** 62% of the curated rules check the
+file format in the condition, with a magic number, `pe.is_pe` or similar,
+against 29% elsewhere. A format check is the cheapest false-positive filter
+there is, and it is also what makes habit 4 unnecessary: a rule that already
+requires `uint16(0) == 0x5a4d` cannot be surprised by an undefined `pe`
+field.
+
+**They bound the size.** 47% against 30%. A loader is not 400 MB. A
+`filesize` limit removes installers, disk images and memory dumps that happen
+to contain your strings.
+
+**They need more than one piece of evidence.** One rule in five outside the
+curated set has a condition that is a single pattern or `any of them`. In the
+curated set it is one in twenty-six. The median curated rule declares four
+patterns, the median rule elsewhere declares one. A single string is an IOC,
+and it stops being useful the day the author of the malware changes it.
+
+Put together, the shape is this:
+
+```
+rule Example_Loader
+{
+  meta:
+    description = "Example loader, config block plus two supporting strings"
+    reference   = "https://example.org/report"
+    hash        = "0000000000000000000000000000000000000000000000000000000000000000"
+
+  strings:
+    $cfg_marker = { 43 46 47 31 [4] 00 00 01 00 }
+    $str_mutex  = "Global\\ldr_mtx_" ascii wide
+    $str_agent  = "Mozilla/5.0 (compatible; ldr" ascii
+    $api_inject = "NtQueueApcThread" ascii fullword
+
+  condition:
+    uint16(0) == 0x5a4d
+    and filesize < 2MB
+    and $cfg_marker
+    and 2 of ($str_*, $api_*)
+}
+```
+
+Reading the condition from the top:
+
+- `uint16(0) == 0x5a4d` and `filesize < 2MB` say what the rule is for. They
+  cost nothing and remove most of the files it will ever see.
+- `$cfg_marker` is the anchor: the one thing that is specific to the family.
+  It is required on its own, not counted with the others.
+- `2 of ($str_*, $api_*)` is the supporting evidence. Any two will do, so
+  the rule survives the day one of them changes. The threshold is smaller
+  than the number of patterns (habit 2), no two patterns are equal (habit 5),
+  and the prefixes end in `_`, so `$str_*` cannot swallow anything else
+  (habit 6).
+- `meta` records where the rule came from and a sample it was tested on,
+  which is what somebody needs in order to check it later (habits 7 and 8).
+
+I tested this rule in YARA 4.5.4 and YARA-X with three inputs: one that
+satisfies it, the same content without the MZ header, and one with the anchor
+and a single supporting string. Only the first one matches, in both engines,
+and `yr check` reports no warnings.
+
+Two cautions about this comparison. It measures structure, not detection:
+nothing here says that a rule with four patterns catches more malware than a
+rule with one. And curation does not fix everything. Per 1,000 rules, the
+curated set has far fewer duplicated patterns (9.8 warnings against 44.6) and
+fewer conditions that can never be true (0.25 against 1.0), but it has more
+wildcard collisions (5.4 against 2.6). Careful authors use wildcard sets
+more, and the collision of habit 6 comes with them.
 
 ## How much of this is out there
 
