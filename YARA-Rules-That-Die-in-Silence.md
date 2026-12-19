@@ -28,6 +28,13 @@ Two repositories were set aside because they would have drowned everything
 else: one holds 126,155 machine-generated rules, the other 21,569 rules that
 only compile inside a scanner that defines its own external variables.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/yara-fig-1-corpus.dark.svg">
+  <img alt="Of 126,039 public YARA rule definitions, 75,094 are distinct rules that compile with YARA-X, 45,489 are copies of another rule and 5,456 are distinct rules that do not compile." src="images/yara-fig-1-corpus.light.svg">
+</picture>
+
+*More than a third of what is published is a copy of something published elsewhere.*
+
 Two things in that table deserve a comment before the mistakes.
 
 **More than a third of public rules are copies.** I compared rules after
