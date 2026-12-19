@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 226" width="800" height="226" role="img" aria-label="Why 5,456 distinct rules do not compile with YARA-X. Imports a module YARA-X does not have: 2,329. Uses an identifier defined by another tool: 1,691. Uses the deprecated 'entrypoint' keyword: 1,319. Everything else, syntax errors included: 117.">
+<rect width="800" height="226" fill="#0d1117"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="40" y="34" font-size="17" font-weight="600" fill="#e6edf3">Why 5,456 rules do not compile</text>
+<text x="40" y="56" font-size="13" fill="#8d96a0">Distinct rules that fail with YARA-X 1.25.0, by cause. Almost none is a language problem.</text>
+<line x1="330" y1="74" x2="330" y2="212" stroke="#30363d" stroke-width="1"/>
+<text x="318" y="97" font-size="13" text-anchor="end" fill="#e6edf3">Imports a module YARA-X does not have</text>
+<rect x="330" y="82" width="340.4" height="20" rx="3" fill="#338ced"/>
+<text x="678.4" y="97" font-size="13" font-weight="600" fill="#e6edf3">2,329</text>
+<text x="318" y="131" font-size="13" text-anchor="end" fill="#e6edf3">Uses an identifier defined by another tool</text>
+<rect x="330" y="116" width="247.1" height="20" rx="3" fill="#338ced"/>
+<text x="585.1" y="131" font-size="13" font-weight="600" fill="#e6edf3">1,691</text>
+<text x="318" y="165" font-size="13" text-anchor="end" fill="#e6edf3">Uses the deprecated 'entrypoint' keyword</text>
+<rect x="330" y="150" width="192.8" height="20" rx="3" fill="#338ced"/>
+<text x="530.8" y="165" font-size="13" font-weight="600" fill="#e6edf3">1,319</text>
+<text x="318" y="199" font-size="13" text-anchor="end" fill="#e6edf3">Everything else, syntax errors included</text>
+<rect x="330" y="184" width="17.1" height="20" rx="3" fill="#338ced"/>
+<text x="355.1" y="199" font-size="13" font-weight="600" fill="#e6edf3">117</text>
+</g>
+</svg>
