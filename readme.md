@@ -1,6 +1,8 @@
 Reverse engineering, C/C++ Developer focused on Android and Windows internals.  
 This repository hosts technical articles, notes, and research findings.
 
+📖 Read these notes as a blog: **https://debugactiveprocess.github.io/notes/**
+
 ## 📄 Articles
 
 - [🔍 Determining Device Type with WMI](Determining-DeviceType-with-WMI.md)
