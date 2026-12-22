@@ -15,3 +15,4 @@ This repository hosts technical articles, notes, and research findings.
 - [📦 Tolerant Parser, Strict Tool: How Two Android Bankers Stop Static Analysis Before It Starts](Android-APK-Anti-Analysis-Parser-Gaps.md)
 - [📊 Your Packer Rule Is Measuring the Wrong Bytes: What 15475 Clean Binaries and 146 Packed Samples Say About Section Entropy](Packer-Detection-With-Section-Entropy.md)
 - [🪦 Rules That Die in Silence: Eight Habits Taken From the Mistakes in 80,000 Public YARA Rules](YARA-Rules-That-Die-in-Silence.md)
+- [🦆 From DuckDB to Splunk in One COPY: Writing a DuckDB Extension for the HTTP Event Collector](DuckDB-to-Splunk-in-One-COPY.md)
